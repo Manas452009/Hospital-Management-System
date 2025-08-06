@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <style>
+        /* General styles */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        /* Header styles */
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        header nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        header nav ul li {
+            margin-left: 15px;
+        }
+
+        header nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Dashboard styles */
+        main {
+            padding: 20px;
+        }
+
+        .dashboard {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .dashboard h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        /* Card styles */
+        .card {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #007bff;
+        }
+
+        .card p {
+            margin: 10px 0 20px;
+            color: #555;
+        }
+
+        .card .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            color: white;
+            background-color: #007bff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .card .btn:hover {
+            background-color: #0056b3;
+        }
+
+        /* Footer styles */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Hospital Management System</h1>
+        <nav>
+            <ul>
+                <li><a href="admindashboard.html">Home</a></li>
+                <li><a href="logout.php">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="dashboard">
+            <h2>Admin Dashboard</h2>
+            <div class="options">
+                <div class="card">
+                    <h3>Add New Doctor</h3>
+                    <p>Create an account for a new doctor in the hospital.</p>
+                    <a href="adddoctor.php" class="btn">Add Doctor</a>
+                </div>
+                <div class="card">
+                    <h3>Add New Patient</h3>
+                    <p>Create an account for a new patient in the hospital.</p>
+                    <a href="addpatient.php" class="btn">Add Patient</a>
+                </div>
+                <div class="card">
+                    <h3>Change Password</h3>
+                    <p>Update your admin account password.</p>
+                    <a href="changepassword.php" class="btn">Change Password</a>
+                </div>
+                <div class="card">
+                    <h3>Manage Accounts</h3>
+                    <p>View ,edit or delete accounts of doctors and patients.</p>
+                    <a href="manageaccounts.php" class="btn">Manage Accounts</a>
+                </div>
+                <div class="card">
+                    <h3>Reports and Analytics</h3>
+                    <p>Access hospital reports and analytics.</p>
+                    <a href="report.html" class="btn">View Reports</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Hospital Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>
